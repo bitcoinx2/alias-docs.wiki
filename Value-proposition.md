@@ -4,32 +4,40 @@ Depending on the scenario, Alias provides different benefits compared to other a
 
 **Credit card, Paypal, Google Pay, Apple Pay, bank transfer (digital fiat + equivalents)**
 
-* Alias transactions are untraceable, so big companies and states can not track your payments and your physical location if you use Alias.
-* Alias is more difficult to use than and not as widely accepted as fiat payment methods.
+* Pros:
+  * Alias transactions are untraceable, so big companies and states can not track your payments and your physical location if you use Alias.
+* Cons:
+  * Alias is more difficult to use than and not as widely accepted as fiat payment methods.
 
 **Physical cash**
 
-* Alias provides a similar level of privacy as cash.
-* Alias is digital so it is more convenient to use
-* Physical cash can not be used for buying things online.
-* Alias is more difficult to use and not as widely accepted as cash
+* Pros:
+  * Alias provides a similar level of privacy as cash.
+  * Alias is digital so it is more convenient to use
+  * Physical cash can not be used for buying things online.
+* Cons:
+  * Alias is more difficult to use and not as widely accepted as cash
 
 **Bitcoin**
 
-* Alias is much faster than Bitcoin.
-* Alias payments can not be traced.
-* Alias is more environment-friendly due to its Proof-of-Stake technology.
-* Alias is not as widely accepted as Bitcoin
-* Alias markets do not provide as much volume as Bitcoin markets
-* Alias is younger than Bitcoin, so users are more likely to experience bugs and glitches.
+* Pros:
+  * Alias is much faster than Bitcoin.
+  * Alias payments can not be traced.
+  * Alias is more environment-friendly due to its Proof-of-Stake technology.
+* Cons:
+  * Alias is not as widely accepted as Bitcoin
+  * Alias markets do not provide as much volume as Bitcoin markets
+  * Alias is younger than Bitcoin, so users are more likely to experience bugs and glitches.
 
 **Monero**
 
-* Alias is somewhat faster than Monero
-* Alias is more environment-friendly due to its Proof-of-Stake technology.
-* Alias is not as widely accepted as Monero
-* Alias markets do not provide as much volume as Monero markets
-* Alias is younger than Monero, so users are more likely to experience bugs and glitches.
+* Pros:
+  * Alias is somewhat faster than Monero
+  * Alias is more environment-friendly due to its Proof-of-Stake technology.
+* Cons:
+  * Alias is not as widely accepted as Monero
+  * Alias markets do not provide as much volume as Monero markets
+  * Alias is younger than Monero, so users are more likely to experience bugs and glitches.
 
 # Scenario-based comparisons
 
