@@ -25,12 +25,9 @@ Also, the following disadvantages of Alias apply independent of the use case and
 
 # Buying physical products in online stores
 
-* Unlike cash, Alias can be used to buy physical products in online stores
-
 # Buying long-term online services (VPN, email, hosting, ...) 
 
 * Unlike digital fiat, Alias does not reveal the identity of the client to the merchant.
-* Unlike cash, Alias can be used to buy long-term online services
 
 # Using on-demand online services
 
