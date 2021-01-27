@@ -35,22 +35,25 @@ Depending on the scenario, Alias provides different benefits compared to other a
 
 ## Buying physical products in physical stores
 
-* Unlike digital fiat, Alias transactions are untraceable, so big companies and states can not track your payments or link them to other online activities if you use Alias.
+Alias transactions are untraceable, so big companies and states can not track your payments and physical location if you use Alias.
 * Alias is more convenient than physical cash because it is digital and can be sent and received using a smartphone.
 * Bitcoin is too slow and expensive to buy physical products in physical stores. Alias is much cheaper and has near-instant transactions.
 
 ## Buying physical products in online stores
 
-* Unlike digital fiat, Alias transactions are untraceable, so big companies and states can not track your payments, habits and behaviors if you use Alias.
+* Unlike digital fiat, Alias transactions are untraceable, so big companies and states can not track your payments and analyze your preferences if you use Alias.
 * Cash is impractical for buying things online. Alias provides a similar level of privacy as cash.
 * Alias transactions are cheaper than Bitcoin transactions.
 
 ## Buying long-term online services (VPN, email, hosting, ...) 
 
-* Unlike digital fiat, Alias hides the identity of the client to the merchant.
+* Unlike digital fiat, Alias hides the identity of the client from the merchant.
+* Unlike digital fiat, Alias transactions are untraceable, so big companies and states can not track your payments and link them to other online activities if you use Alias.
 * Cash is impractical for buying things online. Alias provides a similar level of privacy as cash.
 
 ## Using on-demand online services
 
+* Unlike digital fiat, Alias hides the identity of the client from the merchant.
+* Unlike digital fiat, Alias transactions are untraceable, so big companies and states can not track your payments and analyze your preferences if you use Alias.
 * Cash is impractical for buying things online. Alias provides a similar level of privacy as cash.
 * Bitcoin is too slow and expensive for on-demand online services. Alias is much cheaper and has near-instant transactions.
