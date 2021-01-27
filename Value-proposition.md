@@ -20,8 +20,8 @@ Depending on the scenario, Alias provides different benefits compared to other a
 * Alias payments can not be traced.
 * Alias is more environment-friendly due to its Proof-of-Stake technology.
 * Alias is not as widely accepted as Bitcoin
-* Alias is younger than Bitcoin, so users are more likely to experience bugs and glitches.
 * Alias markets do not provide as much volume as Bitcoin markets
+* Alias is younger than Bitcoin, so users are more likely to experience bugs and glitches.
 
 **Monero**
 
