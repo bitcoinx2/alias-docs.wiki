@@ -49,6 +49,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
 
 * Unlike digital fiat, Alias hides the identity of the client from the merchant.
 * Unlike digital fiat, Alias transactions are untraceable, so big companies and states can not track your payments and link them to other online activities if you use Alias.
+* Unlike Bitcoin, Alias payments can not be traced.
 * Cash is impractical for buying things online. Alias provides a similar level of privacy as cash.
 
 ## Using on-demand online services
@@ -56,4 +57,4 @@ Depending on the scenario, Alias provides different benefits compared to other a
 * Unlike digital fiat, Alias hides the identity of the client from the merchant.
 * Unlike digital fiat, Alias transactions are untraceable, so big companies and states can not track your payments and analyze your preferences if you use Alias.
 * Cash is impractical for buying things online. Alias provides a similar level of privacy as cash.
-* Bitcoin is too slow and expensive for on-demand online services. Alias is much cheaper and has near-instant transactions.
+* Bitcoin is too slow and expensive for on-demand online services. Alias is much cheaper and has near-instant transactions. Also, Alias payments can not be traced.
