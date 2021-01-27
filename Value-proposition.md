@@ -2,14 +2,14 @@ Depending on the scenario, Alias provides different benefits compared to other a
 
 # General comparisons
 
-**Credit card, Paypal, Google Pay, Apple Pay, bank transfer (digital fiat + equivalents)**
+**Alias vs. digital fiat (Credit card, Paypal, Google Pay, Apple Pay, bank transfer etc.)**
 
 * Pros:
   * Alias transactions are untraceable, so big companies and states can not track your payments and your physical location if you use Alias.
 * Cons:
   * Alias is more difficult to use than and not as widely accepted as fiat payment methods.
 
-**Physical cash**
+**Alias vs. physical cash**
 
 * Pros:
   * Alias provides a similar level of privacy as cash.
@@ -18,7 +18,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
 * Cons:
   * Alias is more difficult to use and not as widely accepted as cash
 
-**Bitcoin**
+**Alias vs. Bitcoin**
 
 * Pros:
   * Alias is much faster than Bitcoin.
@@ -29,7 +29,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
   * Alias markets do not provide as much volume as Bitcoin markets
   * Alias is younger than Bitcoin, so users are more likely to experience bugs and glitches.
 
-**Monero**
+**Alias vs. Monero**
 
 * Pros:
   * Alias is somewhat faster than Monero
