@@ -43,7 +43,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
 
 ## Buying physical products in physical stores
 
-* Alias transactions are untraceable, so big companies and states can not track your payments and your physical location if you use Alias.
+* Unlike digital fiat , Alias transactions are untraceable, so big companies and states can not track your payments and your physical location if you use Alias.
 * Alias is more convenient than physical cash because it is digital and can be sent and received using a smartphone.
 * Bitcoin is too slow and expensive to buy physical products in physical stores. Alias is much cheaper and has near-instant transactions.
 
