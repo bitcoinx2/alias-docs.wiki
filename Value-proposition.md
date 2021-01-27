@@ -4,7 +4,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
 
 **Credit card, Paypal, Google Pay, Apple Pay, bank transfer (digital fiat + equivalents)**
 
-* Alias transactions are untraceable, so big companies and states can not track your payments and physical location if you use Alias.
+* Alias transactions are untraceable, so big companies and states can not track your payments and your physical location if you use Alias.
 * Alias is more difficult to use than and not as widely accepted as fiat payment methods.
 
 **Physical cash**
