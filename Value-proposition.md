@@ -9,9 +9,8 @@ In most cases, we will compare Alias to the following alternatives:
 
 In general, the following advantages of Alias apply independent of the use case and will not be repeated each time:
 
-* Alias is more private than digital fiat, so big companies and states can not track your payments, habits and behaviors if you use Alias.
-* Alias is more convenient than physical cash because it is digital and can be sent and received using a smartphone.
-* Alias is much faster than Bitcoin. Also, it is much more environment-friendly due to its Proof-of-Stake technology.
+* Unlike digital fiat, Alias transactions are untraceable, so big companies and states can not track your payments, habits and behaviors if you use Alias.
+* Alias is much faster than Bitcoin. Unlike Bitcoin, Alias payments can not be traced. Also, it is much more environment-friendly due to its Proof-of-Stake technology.
 * Alias is somewhat faster than Monero. Also, it is much more environment-friendly due to its Proof-of-Stake technology.
 
 Also, the following disadvantages of Alias apply independent of the use case and will not be repeated each time:
@@ -22,19 +21,17 @@ Also, the following disadvantages of Alias apply independent of the use case and
 
 # Buying physical products in physical stores
 
-## Pros
-
-* Unlike digital fiat, Alias payments are untraceable. While people will see and identify you while you use physical stores, 
-* Unlike physical cash, Alias is digital so it is easier to handle.
-* Alias transactions are much faster than Bitcoin transactions.
-* Alias transactions are somewhat faster than Monero transactions.
-
-## Cons
-
-* None except for those mentioned above.
+* Alias is more convenient than physical cash because it is digital and can be sent and received using a smartphone.
 
 # Buying physical products in online stores
 
+* Unlike cash, Alias can be used to buy physical products in online stores
+
 # Buying long-term online services (VPN, email, hosting, ...) 
 
+* Unlike digital fiat, Alias does not reveal the identity of the client to the merchant.
+* Unlike cash, Alias can be used to buy long-term online services
+
 # Using on-demand online services
+
+* Unlike Bitcoin, Alias can be conveniently used for on-demand online services due to its transaction speed.
