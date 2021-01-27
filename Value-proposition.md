@@ -12,7 +12,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
 * Alias provides a similar level of privacy as cash.
 * Alias is digital so it is more convenient to use
 * Physical cash can not be used for buying things online.
-* Alias is more difficult to use than and not as widely accepted as cash
+* Alias is more difficult to use and not as widely accepted as cash
 
 **Bitcoin**
 
