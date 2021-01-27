@@ -6,6 +6,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
 
 * Pros:
   * Alias transactions are untraceable, so big companies and states can not track your payments and your physical location if you use Alias.
+  * Users can earn passive income by staking Alias in their wallet
 * Cons:
   * Alias is more difficult to use than and not as widely accepted as fiat payment methods.
 
@@ -15,6 +16,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
   * Alias provides a similar level of privacy as cash.
   * Alias is digital so it is more convenient to use
   * Physical cash can not be used for buying things online.
+  * Users can earn passive income by staking Alias in their wallet
 * Cons:
   * Alias is more difficult to use and not as widely accepted as cash
 
@@ -24,6 +26,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
   * Alias is much faster than Bitcoin.
   * Alias payments can not be traced.
   * Alias is more environment-friendly due to its Proof-of-Stake technology.
+  * Users can earn passive income by staking Alias in their wallet
 * Cons:
   * Alias is not as widely accepted as Bitcoin
   * Alias markets do not provide as much volume as Bitcoin markets
@@ -34,6 +37,7 @@ Depending on the scenario, Alias provides different benefits compared to other a
 * Pros:
   * Alias is somewhat faster than Monero
   * Alias is more environment-friendly due to its Proof-of-Stake technology.
+  * Users can earn passive income by staking Alias in their wallet
 * Cons:
   * Alias is not as widely accepted as Monero
   * Alias markets do not provide as much volume as Monero markets
