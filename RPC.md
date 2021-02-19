@@ -1,9 +1,11 @@
 # RPC documentation
 
-This document lists the non-standard RPC calls that are related to Alias' privacy features.
-
 * `<arg>` means that an argument is required
 * `[arg]` means that an argument is optional
+
+## Privacy-related RPC calls
+
+This section lists the non-standard RPC calls that are related to Alias' privacy features.
 
 Alias uses a dual-coin system, so there are "public" and "private" Alias coins. The system is implemented using stealth addresses and ring signatures. Private coins are split into fixed denominations. When being spent, they are mixed with 9 other unspent outputs of the network that have the same denomination, i.e. the ring size is always 10.
 
@@ -85,6 +87,10 @@ Convert public Alias to private Alias. Can only be used within the same wallet, 
 * `comment` (optional): ?
 * `comment-to` (optional): ?
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
+
+## Standard RPC calls
+
+This section lists RPC calls which are (mostly) in common with other cryptocurrencies. Currently incomplete. Please use the `help` RPC call to get a full list of available commands.
 
 ### `walletpassphrase <passphrase> <timeout> [stakingonly]`
 
