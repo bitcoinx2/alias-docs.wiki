@@ -85,3 +85,11 @@ Convert public Alias to private Alias. Can only be used within the same wallet, 
 * `comment` (optional): ?
 * `comment-to` (optional): ?
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
+
+### `walletpassphrase <passphrase> <timeout> [stakingonly]`
+
+Stores the wallet decryption key in memory for `timeout` seconds.
+
+* `passphrase`: Clear text passphrase that unlocks the wallet
+* `timeout`: Duration (in seconds) for which to unlock the wallet
+* `stakingonly` (optional): If 1, sending functions are disabled.
