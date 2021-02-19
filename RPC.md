@@ -13,7 +13,7 @@ Alias uses a dual-coin system, so there are "public" and "private" Alias coins. 
 
 Estimate fees of a private transaction.
 
-* `amount`: a positive real number and is rounded to the nearest 0.000001
+* `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: a number of outputs of the same amount to include in the signature. Should be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the (hypothetical) transaction.
 
@@ -57,7 +57,7 @@ List private outputs that belong to this wallet.
 Make a private transaction.
 
 * `private_address`: Recipient private address
-* `amount`: a positive real number, rounded to the nearest 0.000001
+* `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction. Only readable by the recipient.
 * `comment` (optional): ?
@@ -69,7 +69,7 @@ Make a private transaction.
 Convert private Alias to public Alias. Can only be used within the same wallet, not for sending coins.
 
 * `private_address`: Stealth address that belongs to the same account/wallet.
-* `amount`: a positive real number and is rounded to the nearest 0.000001
+* `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
 * `comment` (optional): ?
@@ -81,7 +81,7 @@ Convert private Alias to public Alias. Can only be used within the same wallet, 
 Convert public Alias to private Alias. Can only be used within the same wallet, not for sending coins.
 
 * `private_address`: Stealth address that belongs to the same account/wallet.
-* `amount`: a positive real number and is rounded to the nearest 0.000001
+* `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
 * `comment` (optional): ?
