@@ -13,6 +13,7 @@ Estimate fees of a private transaction.
 
 * `amount`: a positive real number and is rounded to the nearest 0.000001
 * `ring_size`: a number of outputs of the same amount to include in the signature. Should be exactly 10.
+* `narration` (optional): Short (max. 24 characters) text to be sent along with the (hypothetical) transaction.
 
 ### `getnewprivateaddress [label]`
 
