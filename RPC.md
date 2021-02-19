@@ -9,7 +9,7 @@ This document lists the non-standard RPC calls that are related to Alias' privac
 
 Estimate fees of a private transaction.
 
-* `amount`: a real number and is rounded to the nearest 0.000001
+* `amount`: a positive real number and is rounded to the nearest 0.000001
 * `ring_size`: a number of outputs of the same amount to include in the signature (?)
 
 ### `getnewprivateaddress [label]`
@@ -17,7 +17,7 @@ Estimate fees of a private transaction.
 Returns a new Alias private address for receiving payments anonymously.
 
 * `label` (optional): a string that describes the purpose of the address (stored locally)
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
+* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
 
 ### `importprivateaddress <scan_secret> <spend_secret> [label]`
 
@@ -26,7 +26,7 @@ Imports a stealth address.
 * `scan_secret`: Stealth address secret that is required to see received payments.
 * `spend_secret`: Stealth address secret that is required to send payments.
 * `label` (optional): a string that describes the purpose of the address (stored locally)
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
+* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
 
 ### `listprivateaddresses [show_secrets]`
 
@@ -52,21 +52,33 @@ List private outputs that belong to this wallet.
 Make a private transaction.
 
 * `private_address`: Recipient private address
-* `amount`: a real number, rounded to the nearest 0.000001
+* `amount`: a positive real number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
 * `comment` (optional): ?
 * `comment-to` (optional): ?
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
+* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
 
 ### `sendprivatetopublic <private_address> <amount> <ring_size> [narration] [comment] [comment-to]`
 
-* `<amount>` is a real number and is rounded to the nearest 0.000001
-* `<ring_size>` is a number of outputs of the same amount to include in the signature
-  * warning: using a ring_size other than 10 is not possible
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
+Convert private Alias to public Alias. Can only be used within the same wallet, not for sending coins.
+
+* `private_address`: Stealth address that belongs to the same account/wallet.
+* `amount`: a positive real number and is rounded to the nearest 0.000001
+* `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
+* `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
+* `comment` (optional): ?
+* `comment-to` (optional): ?
+* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
 
 ### `sendpublictoprivate <private_address> <amount> [narration] [comment] [comment-to]`
 
-* `<amount>` is a real number and is rounded to the nearest 0.000001
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
+Convert public Alias to private Alias. Can only be used within the same wallet, not for sending coins.
+
+* `private_address`: Stealth address that belongs to the same account/wallet.
+* `amount`: a positive real number and is rounded to the nearest 0.000001
+* `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
+* `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
+* `comment` (optional): ?
+* `comment-to` (optional): ?
+* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
