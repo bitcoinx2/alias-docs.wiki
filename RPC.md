@@ -5,12 +5,14 @@ This document lists the non-standard RPC calls that are related to Alias' privac
 * `<arg>` means that an argument is required
 * `[arg]` means that an argument is optional
 
+Alias uses a dual-coin system, so there are "public" and "private" Alias coins. The system is implemented using stealth addresses and ring signatures. Private coins are split into fixed denominations. When being spent, they are mixed with 9 other unspent outputs of the network that have the same denomination, i.e. the ring size is always 10.
+
 ### `estimateprivatefee <amount> <ring_size> [narration]`
 
 Estimate fees of a private transaction.
 
 * `amount`: a positive real number and is rounded to the nearest 0.000001
-* `ring_size`: a number of outputs of the same amount to include in the signature (?)
+* `ring_size`: a number of outputs of the same amount to include in the signature. Should be exactly 10.
 
 ### `getnewprivateaddress [label]`
 
