@@ -28,7 +28,7 @@ Imports a stealth address.
 * `label` (optional): a string that describes the purpose of the address (stored locally)
 * if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
 
-### `listprivateaddresses [show_secrets=0]`
+### `listprivateaddresses [show_secrets]`
 
 List owned stealth addresses.
 
