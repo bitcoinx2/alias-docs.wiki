@@ -7,38 +7,56 @@ This document lists the non-standard RPC calls that are related to Alias' privac
 
 ### `estimateprivatefee <amount> <ring_size> [narration]`
 
-* `<amount>` is a real number and is rounded to the nearest 0.000001
-* `<ring_size>` is a number of outputs of the same amount to include in the signature
+Estimate fees of a private transaction.
+
+* `amount`: a real number and is rounded to the nearest 0.000001
+* `ring_size`: a number of outputs of the same amount to include in the signature (?)
 
 ### `getnewprivateaddress [label]`
 
 Returns a new Alias private address for receiving payments anonymously.
 
+* `label` (optional): a string that describes the purpose of the address (stored locally)
 * if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
 
 ### `importprivateaddress <scan_secret> <spend_secret> [label]`
 
-Import an owned stealth addresses.
+Imports a stealth address.
 
+* `scan_secret`: Stealth address secret that is required to see received payments.
+* `spend_secret`: Stealth address secret that is required to send payments.
+* `label` (optional): a string that describes the purpose of the address (stored locally)
 * if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
 
 ### `listprivateaddresses [show_secrets=0]`
 
 List owned stealth addresses.
 
+* `show_secrets` (optional): If 1, show scan and send secrets. If wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first.
+
 ### `privateinfo [recalculate]`
 
-list outputs in system.
+List private outputs that exist on the Alias blockchain.
+
+* `recalculate` (optional): If 1, recount private outputs.
 
 ### `privateoutputs [systemTotals] [show_immature_outputs]`
 
-* `[systemTotals]` if true displays the total no. of coins in the system.
+List private outputs that belong to this wallet.
+
+* `systemTotals` (optional): If 1, show the total number of private outputs with the same size that exist on the Alias blockchain
+* `show_immature_outputs` (optional): If 1, include immature private outputs.
 
 ### `sendprivate <private_address> <amount> <ring_size> [narration] [comment] [comment-to]`
 
-* `<amount>` is a real number and is rounded to the nearest 0.000001
-* `<ring_size>` is a number of outputs of the same amount to include in the signature
-  * warning: using a `ring_size` other than 10 is not possible
+Make a private transaction.
+
+* `private_address`: Recipient private address
+* `amount`: a real number, rounded to the nearest 0.000001
+* `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
+* `narration` (optional): Short (max. 24 characters) text to sent along with the transaction.
+* `comment` (optional): ?
+* `comment-to` (optional): ?
 * if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
 
 ### `sendprivatetopublic <private_address> <amount> <ring_size> [narration] [comment] [comment-to]`
