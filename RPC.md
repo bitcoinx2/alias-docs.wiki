@@ -54,7 +54,7 @@ Make a private transaction.
 * `private_address`: Recipient private address
 * `amount`: a real number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
-* `narration` (optional): Short (max. 24 characters) text to sent along with the transaction.
+* `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
 * `comment` (optional): ?
 * `comment-to` (optional): ?
 * if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase` first
