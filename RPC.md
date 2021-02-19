@@ -20,7 +20,7 @@ Estimate fees of a private transaction.
 Returns a new Alias private address for receiving payments anonymously.
 
 * `label` (optional): a string that describes the purpose of the address (stored locally)
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
+* if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
 ### `importprivateaddress <scan_secret> <spend_secret> [label]`
 
@@ -29,13 +29,13 @@ Imports a stealth address.
 * `scan_secret`: Stealth address secret that is required to see received payments.
 * `spend_secret`: Stealth address secret that is required to send payments.
 * `label` (optional): a string that describes the purpose of the address (stored locally)
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
+* if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
 ### `listprivateaddresses [show_secrets]`
 
 List owned stealth addresses.
 
-* `show_secrets` (optional): If 1, show scan and send secrets. If wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first.
+* `show_secrets` (optional): If 1, show scan and send secrets. If wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
 ### `privateinfo [recalculate]`
 
@@ -60,7 +60,7 @@ Make a private transaction.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction. Only readable by the recipient.
 * `comment` (optional): ?
 * `comment-to` (optional): ?
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
+* if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
 ### `sendprivatetopublic <private_address> <amount> <ring_size> [narration] [comment] [comment-to]`
 
@@ -72,7 +72,7 @@ Convert private Alias to public Alias. Can only be used within the same wallet, 
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
 * `comment` (optional): ?
 * `comment-to` (optional): ?
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
+* if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
 ### `sendpublictoprivate <private_address> <amount> [narration] [comment] [comment-to]`
 
@@ -84,4 +84,4 @@ Convert public Alias to private Alias. Can only be used within the same wallet, 
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
 * `comment` (optional): ?
 * `comment-to` (optional): ?
-* if wallet is encrypted, requires wallet passphrase to be set with `walletpassphrase`, first
+* if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
