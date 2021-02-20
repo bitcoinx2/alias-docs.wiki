@@ -60,8 +60,8 @@ Make a private transaction.
 * `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction. Only readable by the recipient.
-* `comment` (optional): ?
-* `comment-to` (optional): ?
+* `comment` (optional): Transaction comment for local record keeping
+* `comment-to` (optional): Recipient description for local record keeping
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
 ### `sendprivatetopublic <private_address> <amount> <ring_size> [narration] [comment] [comment-to]`
@@ -72,8 +72,8 @@ Convert private Alias to public Alias. Can only be used within the same wallet, 
 * `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction. Only readable by the recipient.
-* `comment` (optional): ?
-* `comment-to` (optional): ?
+* `comment` (optional): Transaction comment for local record keeping
+* `comment-to` (optional): Recipient description for local record keeping
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
 ### `sendpublictoprivate <private_address> <amount> [narration] [comment] [comment-to]`
@@ -84,8 +84,8 @@ Convert public Alias to private Alias. Can only be used within the same wallet, 
 * `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction. Only readable by the recipient.
-* `comment` (optional): ?
-* `comment-to` (optional): ?
+* `comment` (optional): Transaction comment for local record keeping
+* `comment-to` (optional): Recipient description for local record keeping
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
 ## Standard RPC calls
