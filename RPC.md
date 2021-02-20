@@ -50,7 +50,7 @@ List owned stealth addresses in JSON format.
 
 * `show_secrets` (optional): If 1, show scan and send secrets. If wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
-Output: List of JSON entries:
+Output: JSON list containing:
 
 * `Account`: Account that the following entries belong to
 * `Stealth Address`:
@@ -66,6 +66,30 @@ Output: List of JSON entries:
 List private outputs that exist on the Alias blockchain.
 
 * `recalculate` (optional): If 1, recount private outputs.
+
+Output: A JSON list containing: Table header, table entries (key-value pairs), summary entries
+
+* JSON table columns:
+  * `No.Exists`: Total number of outputs with this value
+  * `No.Mature`: Number of mature outputs with this value
+  * `No.Unspends`: Number of unspent outputs with this value
+  * `No.Mixins`
+  * `No.MixinsStaking`
+  * `No.Stakes`
+  * `No.Compromised`
+  * `Compromised Height`
+  * `Least Depth`
+  * `value`: Output size
+* `total outputs`: Total number of private outputs
+* `total value`: Total value of private outputs ever created
+* `total mature outputs`
+* `total mature value`
+* `total spend outputs`
+* `total spend value`
+* `total stake outputs`
+* `total stake value`
+* `total compromised outputs`
+* `total compromised value`
 
 ### `privateoutputs [systemTotals] [show_immature_outputs]`
 
