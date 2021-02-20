@@ -46,7 +46,7 @@ Output: Success or error message
 
 ### `listprivateaddresses [show_secrets]`
 
-List owned stealth addresses in JSON format.
+List owned stealth addresses.
 
 * `show_secrets` (optional): If 1, show scan and send secrets. If wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
