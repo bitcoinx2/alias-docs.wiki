@@ -98,6 +98,18 @@ List private outputs that belong to this wallet.
 * `systemTotals` (optional): If 1, show the total number of private outputs with the same size that exist on the Alias blockchain
 * `show_immature_outputs` (optional): If 1, include immature private outputs.
 
+Output: A JSON list containing: Table header, table entries (key-value pairs), summary entry
+
+* JSON table columns:
+  * If systemTotals == 0 (default): 
+    * `No. of coins`: Number of outputs of this size
+    * `amount`: Output size
+  * If systemTotals == 1:
+    * `No. of coins owned`: Number of outputs of this size
+    * `No. of system coins available`: Total number of outputs of this size on the blockchain
+    * `amount`: Output size
+* `total` / `total currency owned`: Total value of private coins owned by this wallet
+
 ### `sendprivate <private_address> <amount> <ring_size> [narration] [comment] [comment-to]`
 
 Make a private transaction.
