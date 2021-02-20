@@ -56,7 +56,7 @@ List private outputs that belong to this wallet.
 
 Make a private transaction.
 
-* `private_address`: Recipient private address
+* `private_address`: Recipient stealth address
 * `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction. Only readable by the recipient.
@@ -91,6 +91,16 @@ Convert public Alias to private Alias. Can only be used within the same wallet, 
 ## Standard RPC calls
 
 This section lists RPC calls which are (mostly) in common with other cryptocurrencies. Currently incomplete. Please use the `help` RPC call to get a full list of available commands.
+
+### `sendtoaddress <public_address> <amount> [comment] [comment-to] [narration]`
+
+Make a public transaction.
+
+* `public_address`: Recipient address
+* `amount`: a positive rational number, rounded to the nearest 0.000001
+* `comment` (optional): Transaction comment for local record keeping
+* `comment-to` (optional): Recipient description for local record keeping
+* `narration` (optional): Short (max. 24 characters) text to be included in the transaction. Readable by everyone.
 
 ### `walletpassphrase <passphrase> <timeout> [stakingonly]`
 
