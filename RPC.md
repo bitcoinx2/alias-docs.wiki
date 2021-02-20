@@ -122,6 +122,8 @@ Make a private transaction.
 * `comment-to` (optional): Recipient description for local record keeping
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
+Output: Transaction hash
+
 ### `sendprivatetopublic <private_address> <amount> <ring_size> [narration] [comment] [comment-to]`
 
 Convert private Alias to public Alias. Can only be used within the same wallet, not for sending coins.
@@ -134,6 +136,8 @@ Convert private Alias to public Alias. Can only be used within the same wallet, 
 * `comment-to` (optional): Recipient description for local record keeping
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
+Output: Transaction hash
+
 ### `sendpublictoprivate <private_address> <amount> [narration] [comment] [comment-to]`
 
 Convert public Alias to private Alias. Can only be used within the same wallet, not for sending coins.
@@ -145,6 +149,8 @@ Convert public Alias to private Alias. Can only be used within the same wallet, 
 * `comment` (optional): Transaction comment for local record keeping
 * `comment-to` (optional): Recipient description for local record keeping
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
+
+Output: Transaction hash
 
 ## Standard RPC calls
 
@@ -160,6 +166,8 @@ Make a public transaction.
 * `comment-to` (optional): Recipient description for local record keeping
 * `narration` (optional): Short (max. 24 characters) text to be included in the transaction. Readable by everyone.
 
+Output: Transaction hash
+
 ### `walletpassphrase <passphrase> <timeout> [stakingonly]`
 
 Stores the wallet decryption key in memory for `timeout` seconds.
@@ -167,3 +175,5 @@ Stores the wallet decryption key in memory for `timeout` seconds.
 * `passphrase`: Clear text passphrase that unlocks the wallet
 * `timeout`: Duration (in seconds) for which to unlock the wallet
 * `stakingonly` (optional): If 1, sending functions are disabled.
+
+Output: None
