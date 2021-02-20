@@ -17,12 +17,21 @@ Estimate fees of a private transaction.
 * `ring_size`: a number of outputs of the same amount to include in the signature. Should be exactly 10.
 * `narration` (optional): Short (max. 24 characters) text to be sent along with the (hypothetical) transaction.
 
+Output:
+
+* `Estimated bytes`: Estimated size of the transaction, in bytes.
+* `Estimated inputs`: Estimated number of inputs used
+* `Estimated outputs`: Estimated number of outputs generated
+* `Estimated fee`: Estimated fee for the transaction.
+
 ### `getnewprivateaddress [label]`
 
 Returns a new Alias private address for receiving payments anonymously.
 
 * `label` (optional): a string that describes the purpose of the address (stored locally)
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
+
+Output: A stealth address
 
 ### `importprivateaddress <scan_secret> <spend_secret> [label]`
 
@@ -33,11 +42,24 @@ Imports a stealth address.
 * `label` (optional): a string that describes the purpose of the address (stored locally)
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
 
+Output: Success or error message
+
 ### `listprivateaddresses [show_secrets]`
 
-List owned stealth addresses.
+List owned stealth addresses in JSON format.
 
 * `show_secrets` (optional): If 1, show scan and send secrets. If wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
+
+Output: List of JSON entries:
+
+* `Account`: Account that the following entries belong to
+* `Stealth Address`:
+  * If show_secrets == 0 (default): String of the form `<Stealth address> - <label>`
+  * If show_secrets == 1:
+    * `Label`: Address label
+    * `Address`: Stealth address
+    * `Scan Secret`: Stealth address secret that is required to see received payments.
+    * `Spend Secret`: Stealth address secret that is required to send payments.
 
 ### `privateinfo [recalculate]`
 
