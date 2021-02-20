@@ -71,7 +71,7 @@ Convert private Alias to public Alias. Can only be used within the same wallet, 
 * `private_address`: Stealth address that belongs to the same account/wallet.
 * `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
-* `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
+* `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction. Only readable by the recipient.
 * `comment` (optional): ?
 * `comment-to` (optional): ?
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
@@ -83,7 +83,7 @@ Convert public Alias to private Alias. Can only be used within the same wallet, 
 * `private_address`: Stealth address that belongs to the same account/wallet.
 * `amount`: a positive rational number, rounded to the nearest 0.000001
 * `ring_size`: number of outputs of the same amount to include in the signature. Must be exactly 10.
-* `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction.
+* `narration` (optional): Short (max. 24 characters) text to be sent along with the transaction. Only readable by the recipient.
 * `comment` (optional): ?
 * `comment-to` (optional): ?
 * if wallet is encrypted, requires wallet to be unlocked using `walletpassphrase`, first.
