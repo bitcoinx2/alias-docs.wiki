@@ -10,4 +10,4 @@ Products and services that you can pay for using Alias!
 
 ## Marketing services
 
-* Rhubarb Media (https://rhubarbmedia.ca/): Branding & identity, web design, sales & marketing media, branding & event marketing
+* Rhubarb Media (https://rhubarbmedia.ca/): Branding, web design, marketing media, event marketing
