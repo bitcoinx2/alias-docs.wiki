@@ -6,7 +6,7 @@ Products and services that you can pay for using Alias!
 
 ## General market places
 
-* Mobile Pay Coin Marketplace (https://market.mcpc.io/)
+* Mobile Pay Coin Marketplace (https://market.mcpc.io/): IT accesoires, software, clothes, baking tools etc.
 
 ## Marketing services
 
