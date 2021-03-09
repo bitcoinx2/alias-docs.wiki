@@ -4,6 +4,10 @@ Products and services that you can pay for using Alias!
 
 * D. Alex Nixon (www.dalexnixon.art)
 
+## General market places
+
+* Mobile Pay Coin Marketplace (https://market.mcpc.io/)
+
 ## Marketing services
 
 * Rhubarb Media (https://rhubarbmedia.ca/)
