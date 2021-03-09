@@ -2,7 +2,7 @@ Products and services that you can pay for using Alias!
 
 ## Art
 
-* D. Alex Nixon (www.dalexnixon.art): Physical paintings
+* D. Alex Nixon (www.dalexnixon.art): Physical paintings, post-modern style
 
 ## General market places
 
