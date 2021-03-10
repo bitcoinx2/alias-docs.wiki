@@ -1,4 +1,4 @@
-Products and services that you can pay for with Alias!
+Products and services that you can pay for with [Alias](https://alias.cash/)!
 
 ## Art
 
