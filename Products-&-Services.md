@@ -1,4 +1,4 @@
-Products and services that you can pay for using Alias!
+Products and services that you can pay for with Alias!
 
 ## Art
 
@@ -7,6 +7,10 @@ Products and services that you can pay for using Alias!
 ## General market places
 
 * Mobile Pay Coin Marketplace (https://market.mcpc.io/): IT accessories, software, clothes, baking tools etc.
+
+## IT service providers
+
+* V4V Club (http://www.v4v.club/): Cloud Data Storage and Email
 
 ## Marketing services
 
