@@ -11,7 +11,7 @@ Products and services that you can pay for with [Alias](https://alias.cash/)!
 ## Online shops
 
 * Mobile Pay Coin Marketplace (https://market.mcpc.io/): IT accessories, software, clothes, baking tools etc.
-
+* The BOB Shop (https://bobcrypto.co/product-category/alias-merch/): Cryptocurrency merchandise, including Alias shirts and sweaters!
 
 ## Marketing services
 
