@@ -3,6 +3,16 @@
 * `<arg>` means that an argument is required
 * `[arg]` means that an argument is optional
 
+How to accept private Alias transactions:
+
+* Generate a new Alias address using `getnewprivateaddress`
+* Call `listtransactions` in regular intervals. Filter for transactions where `address` is the new generated address. Store the `txid` and `amount`.
+* Call `gettransaction <txid>`. Check whether `confirmations` meets your minimum requirement.
+
+How to send private Alias transactions:
+
+* Use `sendprivate` 
+
 ## Privacy-related RPC calls
 
 This section lists the non-standard RPC calls that are related to Alias' privacy features.
