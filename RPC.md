@@ -168,6 +168,31 @@ Make a public transaction.
 
 Output: Transaction hash
 
+### `listtransactions [account] [count] [from] [show_coinstake]`
+
+Returns up to [count] most recent transactions skipping the first [from] transactions for account [account].
+
+* `account` (optional): Broken, use `*`
+* `count` (optional): Number of transactions to show. Default 10
+* `from` (optional): Number of transactions to skip (e.g. skip the 10 most recent transactions). Default 0.
+* `show_coinstake` (optional): If 0, hide staking transactions. Default 1.
+
+Output: JSON list containing:
+
+* `account`: Broken, please ignore. Sometimes the address label.
+* `address`: The address the transaction was received to
+* `category`: mature/immature. Whether the transaction can be spent or has to mature, first
+* `amount`: Transaction amount
+* `currency`: PUBLIC/PRIVATE. Indicates whether `address` is a public or private address
+* `version`: Always 1.
+* `confirmations`: The number of confirmations of this transaction (included block depth)
+* `generated`: true/false. Whether this is a staking transaction or not
+* `blockhash`: Hash of the block this transaction is included in
+* `blockindex`: Position of this transaction in the block
+* `blocktime`: Timestamp of the block
+* `txid`: Transaction ID of this transaction
+* `time`: Timestamp of the transaction
+* `timereceived`: Timestamp of the time the transaction was received before it was included in a block
 ### `walletpassphrase <passphrase> <timeout> [stakingonly]`
 
 Stores the wallet decryption key in memory for `timeout` seconds.
